@@ -72,7 +72,6 @@ main {
     flex-direction: column;
     background-color:rgba(226, 226, 226, 0.738);
     border-bottom: 1px solid black;
-    
 }
 
 .project-info h1 {
@@ -87,12 +86,52 @@ main {
 	margin-bottom: 5px
 }
 
+/* Image Carousel */
+
+#img-carousel {
+  height: 620px;
+  padding: 0;
+  display: flex;
+  gap:4vw;
+
+  overflow-x: scroll;
+  scroll-snap-type: x mandatory;
+
+  anchor-name: --my-carousel;
+}
+
+#img-carousel li {
+  max-width: 88%;
+  list-style-type: none;
+  background-color: #eeeeee;
+  border: 1px solid #dddddd;
+  padding: 0;
+
+  flex: 0 0 88%;
+
+  scroll-snap-align: center;
+}
+
+#img-carousel img {
+	max-width: 100%;
+}
 
 
 
+#img-carousel::scroll-button(*) {
+  position: absolute;
+  position-anchor: --my-carousel;
+}
 
+#img-carousel::scroll-button(left) {
+  right: calc(anchor(left) - 70px);
+  bottom: calc(anchor(top) + 13px);
+}
 
-
+#img-carousel::scroll-button(right) {
+  left: calc(anchor(right) - 70px);
+  bottom: calc(anchor(top) + 13px);
+}
 
 
 
