@@ -1,0 +1,43 @@
+body {
+    padding: 5px;
+}
+
+nav {
+    border-top: 2px solid;
+    border-bottom: 2px solid;
+    padding-right: 15px;
+    margin-bottom: 30px;;
+}
+
+.nav-list {
+    display: flex;
+    gap: 12px;
+ 
+}
+
+.nav-li { 
+    list-style: none;
+}
+
+.page-title {
+    margin-right: auto;
+}
+
+#logo-image {
+    height: 17px;
+}
+
+.about-me {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.about-me p {
+    padding: 0 100px 0;
+}
+
+.introduction-pic {
+    height: 300px;
+
+}
